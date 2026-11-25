@@ -62,7 +62,7 @@ The env.example file contains these core variables:
 | `COGNITION_OPENAI_MODEL_NAME` | Model for extraction/verification | `gpt-4o` |
 | `OPENAI_*`, `MEMORY_SERVICE_EMBEDDING_*` | Used by the memory-service stack (chat sample app, embeddings), not by the processor | — |
 
-**Note**: Replace all `<your-api-key>` placeholders with your actual keys before running. The contradiction detector uses its own LLM settings (`cognition.contradiction.llm.*`, default Ollama `llama3.2`), independent of the `memory` model above. Point it at a reachable LLM or disable the contradiction processes if you do not run Ollama.
+**Note**: Replace all `<your-api-key>` placeholders with your actual keys before running. The contradiction detector calls the same `memory` model as extraction (its AI service is bound to the named model `memory`). The `cognition.contradiction.llm.*` keys in `application.properties` are only reported in process inspection; they do not choose the model.
 
 ## Currently Implemented Processes
 

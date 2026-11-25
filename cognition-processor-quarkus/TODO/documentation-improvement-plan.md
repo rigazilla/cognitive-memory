@@ -48,7 +48,7 @@ Add these to the Astro site and its sidebar. Reuse the working curl flow in `doc
 4. **Glossary**: dirty window, debounce, evidence pack, checkpoint, salience, provenance, substrate vs cognition, process.
 5. **Process catalogue** (one page per or one table): trigger, default state, LLM calls, output namespace, metrics. Base it on the table in `AGENTS.md`.
 6. **Configuration reference**: all `cognition.*`, `memory-service.*`, `salience.*`, LLM provider keys. Include per-process and per-resource overrides (`cognition.process.<id>.…`, `api-key-ref`), currently documented only in `DONE/017-resource-configuration-system.md`.
-7. **LLM provider guide**: openai / ollama / vertex-ai-gemini; the separate contradiction-detector LLM (`cognition.contradiction.llm.*`, default Ollama `llama3.2`).
+7. **LLM provider guide**: openai / ollama / vertex-ai-gemini. All five AI services (extractor, verifier, contradiction detector, profile consolidator, metadata extractor) use the named model `memory`. `cognition.contradiction.llm.*` is informational only.
 8. **Operations and troubleshooting**: health and `/q/metrics`, token tracking (`DONE/026`), checkpoint reset (`cognition.checkpoint.reset-on-startup`), common errors (gRPC not connected, 401, empty LLM responses, salience dropping short test messages).
 9. **Security and auth model**: API key, admin client id, on-behalf-of authorization (`DONE/014`). Memory-service-side settings need verification (see below).
 10. **Contributor docs**: how to add a process (expand the 5 bullets in `AGENTS.md`), index of `DONE/`, a `CONTRIBUTING.md`, a `CHANGELOG`.

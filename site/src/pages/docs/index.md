@@ -5,6 +5,13 @@ title: Overview
 
 The Cognitive Memory processor is an intelligent cognition layer that sits between AI agents and [Memory Service](https://github.com/chirino/memory-service). It automatically extracts salient memories from conversations and stores them back with full provenance.
 
+## Where to go next
+
+- **New here?** Follow the [Tutorial](/docs/getting-started/) to go from a chat message to a verified memory.
+- **Want to understand it?** Read [Concepts](/docs/concepts/) for the pipeline, memory model and provenance.
+- **Running it?** See [Processes](/docs/processes/) and [Configuration](/docs/configuration/).
+- **Unfamiliar term?** Check the [Glossary](/docs/glossary/).
+
 ## Architecture
 
 ```

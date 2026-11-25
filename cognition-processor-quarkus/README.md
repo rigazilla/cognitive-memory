@@ -64,7 +64,7 @@ Defaults target a local development setup (memory-service on `localhost:8082`, p
 - OpenAI settings: `COGNITION_OPENAI_BASE_URL`, `COGNITION_OPENAI_API_KEY`, `COGNITION_OPENAI_MODEL_NAME` (default `gpt-4o`)
 - Debounce and batching: `cognition.scheduler.*` (default: 1 minute quiet period, 5 minute max age, 24 entries per batch, 8 concurrent jobs)
 - LLM retries: `cognition.llm.retry.*`
-- Contradiction detection LLM: `cognition.contradiction.llm.*` (default: Ollama `llama3.2`; independent of the `memory` model)
+- Contradiction detection: uses the same `memory` model as extraction. The `cognition.contradiction.llm.*` keys are reported in process inspection only and do not select the model (see [Configuration](../site/src/pages/docs/configuration.md))
 - Verification stage: `cognition.durable-memory-extraction.verifier.enabled`
 
 All `cognition.*` and `memory-service.*` keys are typed in [`CognitionConfig`](src/main/java/io/github/rigazilla/memory/cognition/config/CognitionConfig.java) and [`MemoryServiceConfig`](src/main/java/io/github/rigazilla/memory/cognition/config/MemoryServiceConfig.java), which document each key and default.
