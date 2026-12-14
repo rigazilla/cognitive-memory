@@ -99,9 +99,7 @@ The env.example file contains these core variables:
 
 ### 1. Start Both Services
 
-**Option A: Using Docker Compose Profile**
-
-> Unverified: this relies on a `cognition` Docker Compose profile in the memory-service repository. If `docker compose --profile cognition up` does not start the processor, use Option B.
+**Option A: Using Docker Compose Profile (Easiest)**
 
 Start both services together with a single command:
 ```bash

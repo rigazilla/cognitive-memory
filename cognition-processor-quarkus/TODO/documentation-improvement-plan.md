@@ -72,7 +72,7 @@ Add these to the Astro site and its sidebar. Reuse the working curl flow in `doc
 
 ## Still unverified (need memory-service access or maintainer input)
 
-- That `docker compose --profile cognition up` exists in the memory-service repo (marked "Unverified" in `docs/testing-guide.md`).
+- (Resolved) `docker compose --profile cognition up` exists and works in the memory-service repo.
 - (Resolved) `admin-api-key-1` does not exist; upstream commit `0039c6a` switched the curl examples to `cognition-processor-key-123` with `X-API-Key` only plus `X-User-ID` (OIDC-enabled memory-service rejects `Authorization: Bearer <api-key>`).
 - The memory-service settings the processor depends on: `MEMORY_SERVICE_API_KEYS_COGNITION_PROCESSOR` and `MEMORY_SERVICE_ROLES_ADMIN_CLIENTS` (named in `application.properties` comments, not in `memory-service/.env.example`).
 - Whether `quarkus.langchain4j.ollama.memory.chat-model.model-id` needs setting for Ollama runs.
